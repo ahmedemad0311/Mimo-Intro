@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<script src="https://ahmedemad0311.github.io/Mimo-Assets/mimo-intro.js"></script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mimo | أحمد قنانة - Ahmed Qunana</title>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif;background:#07070a;color:#f2f2f2;overflow-x:hidden}
+canvas{position:fixed;inset:0;z-index:0}
+main{position:relative;z-index:1}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:14px}
+.mimo{font-size:clamp(4.5rem,22vw,12rem);font-weight:900;letter-spacing:.06em;direction:ltr;display:flex;gap:.02em;line-height:1}
+.mimo span{display:inline-block;color:#e11d2e;opacity:0;transform:translateY(80px) rotateX(90deg) scale(.4);animation:pop .9s cubic-bezier(.2,1.4,.4,1) forwards,glow 2.4s ease-in-out 1.4s infinite alternate}
+.mimo span:nth-child(1){animation-delay:.2s,1.4s}.mimo span:nth-child(2){animation-delay:.4s,1.6s}.mimo span:nth-child(3){animation-delay:.6s,1.8s}.mimo span:nth-child(4){animation-delay:.8s,2s}
+@keyframes pop{to{opacity:1;transform:none}}
+@keyframes glow{from{text-shadow:0 0 8px #e11d2e,0 0 24px #7a0f18}to{text-shadow:0 0 22px #ff3344,0 0 60px #e11d2e,0 0 90px #7a0f18}}
+.name{font-size:clamp(1.4rem,5vw,2.4rem);font-weight:700;direction:ltr;min-height:1.3em}
+.name::after{content:'|';color:#e11d2e;animation:blink .7s infinite}
+@keyframes blink{50%{opacity:0}}
+.ar{font-size:clamp(1.2rem,4vw,1.8rem);color:#ccc;opacity:0;animation:fade 1s 3s forwards}
+.tag{color:#e11d2e;font-weight:700;opacity:0;animation:fade 1s 3.4s forwards}
+@keyframes fade{to{opacity:1}}
+.hint{position:absolute;bottom:24px;color:#777;animation:bob 1.6s infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+section{max-width:860px;margin:0 auto;padding:60px 20px}
+h2{font-size:1.8rem;margin-bottom:22px}h2 span{color:#e11d2e}
+.rev{opacity:0;transform:translateY(40px);transition:all .8s}.rev.in{opacity:1;transform:none}
+.card{background:rgba(22,22,26,.85);border:1px solid #2a2a30;border-radius:16px;padding:20px;transition:.3s}
+.card:hover{border-color:#e11d2e;transform:translateY(-4px) rotate(-.4deg);box-shadow:0 10px 30px rgba(225,29,46,.2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card h3{margin-bottom:6px}.card p{color:#aaa;font-size:.95rem}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skills b{background:#e11d2e;border-radius:99px;padding:8px 18px}
+a.btn{display:inline-block;margin:6px;background:#e11d2e;color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:12px 22px;transition:.2s}a.btn:hover{background:#ff3344;transform:scale(1.06)}
+footer{text-align:center;color:#666;padding:30px}
+</style></head><body>
+<canvas id="c"></canvas>
+<main>
+<div class="hero">
+ <div class="mimo" aria-label="Mimo"><span>M</span><span>I</span><span>M</span><span>O</span></div>
+ <div class="name" id="nm"></div>
+ <div class="ar">أحمد قنانة</div>
+ <div class="tag">// Web Developer in the making //</div>
+ <div class="hint">↓</div>
+</div>
+<section class="rev"><h2><span>#</span> السيرة الذاتية (CV)</h2>
+ <div class="card"><h3>أحمد قنانة | Ahmed Qunana (Mimo)</h3><p>مبرمج مصري بيتعلم تطوير الويب من الصفر. ببني مواقع ومشاريع حقيقية بنفسي، وكل مشاريعي تحت اسم Mimo.</p></div></section>
+<section class="rev"><h2><span>#</span> المهارات</h2><div class="skills"><b>HTML</b><b>CSS</b><b>تصميم واجهات</b><b>GitHub Pages</b></div></section>
+<section class="rev"><h2><span>#</span> المشاريع</h2><div class="grid">
+ <div class="card"><h3>Mimo Store (Shoes)</h3><p>متجر سنيكرز</p></div>
+ <div class="card"><h3>Mimo Restaurant</h3><p>موقع مطعم</p></div>
+ <div class="card"><h3>Mimo Pass</h3><p>مولد كلمات مرور</p></div>
+ <div class="card"><h3>Mimo Tasks</h3><p>مدير مهام</p></div>
+ <a class="card" href="https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/" style="color:inherit;text-decoration:none"><h3>Mimo Sites</h3><p>١٠ مواقع صغيرة ←</p></a></div></section>
+<section class="rev"><h2><span>#</span> تواصل معايا</h2>
+ <a class="btn" href="https://github.com/ahmedemad0311" target="_blank">GitHub</a>
+ <a class="btn" href="mailto:ahmedemadknana@gmail.com">إيميل</a>
+ <a class="btn" href="https://wa.me/201022734368" target="_blank">واتساب</a>
+ <a class="btn" href="https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/">البورتفوليو</a></section>
+<footer>© Mimo - Ahmed Qunana</footer>
+</main>
+<script>
+const t='Ahmed Qunana',nm=document.getElementById('nm');let i=0;setTimeout(function k(){nm.textContent=t.slice(0,++i);if(i<t.length)setTimeout(k,110)},1500);
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});document.querySelectorAll('.rev').forEach(x=>io.observe(x));
+const cv=document.getElementById('c'),g=cv.getContext('2d');let W,H,P=[];function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+for(let n=0;n<70;n++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.6,vy:(Math.random()-.5)*.6});
+let mx=-999,my=-999;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
+(function d(){g.clearRect(0,0,W,H);P.forEach((p,a)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;g.fillStyle='#e11d2e';g.fillRect(p.x,p.y,2.5,2.5);for(let b=a+1;b<P.length;b++){const q=P[b],dx=p.x-q.x,dy=p.y-q.y,s=dx*dx+dy*dy;if(s<14000){g.strokeStyle='rgba(225,29,46,'+(1-s/14000)*.35+')';g.beginPath();g.moveTo(p.x,p.y);g.lineTo(q.x,q.y);g.stroke()}}const dx=p.x-mx,dy=p.y-my;if(dx*dx+dy*dy<22000){g.strokeStyle='rgba(255,255,255,.4)';g.beginPath();g.moveTo(p.x,p.y);g.lineTo(mx,my);g.stroke()}});requestAnimationFrame(d)})();
+</script></body></html>
