@@ -6,4 +6,4 @@ A name and title animation with a CV that types itself out letter by letter, an 
 
 > أنيميشن للاسم واللقب مع سيرة ذاتية بتتكتب حرف حرف، وخلفية متحركة، وبيشتغل على أي مقاس شاشة.
 
-Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 320 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
+Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 330 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
