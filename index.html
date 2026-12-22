@@ -58,20 +58,21 @@ footer{text-align:center;color:#666;padding:30px}
 .tops .btn{font-size:.92rem;padding:10px 18px}
 /* --- certificates --- */
 .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.cert{position:relative;display:flex;gap:16px;background:rgba(22,22,26,.85);border:1px solid #2a2a30;border-radius:16px;padding:20px;overflow:hidden;transition:.3s}
+.cert{position:relative;display:flex;flex-direction:column;gap:14px;background:rgba(22,22,26,.85);border:1px solid #2a2a30;border-radius:16px;padding:22px;overflow:hidden;transition:.3s}
 .cert::before{content:'';position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#e11d2e,#7a0f18)}
 .cert:hover{border-color:#e11d2e;transform:translateY(-4px);box-shadow:0 10px 30px rgba(225,29,46,.2)}
-.cert-badge{flex:0 0 auto;width:52px;height:52px;border-radius:14px;background:radial-gradient(circle at 30% 25%,#ff3344,#a30f1c);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.72rem;letter-spacing:.04em;color:#fff;direction:ltr;box-shadow:0 6px 18px rgba(225,29,46,.35)}
-.cert-body{min-width:0}
-.cert-body h3{font-size:1.02rem;line-height:1.5;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.cert-tag{font-size:.7rem;font-weight:700;color:#ff5b6b;background:rgba(225,29,46,.12);border:1px solid rgba(225,29,46,.35);border-radius:99px;padding:2px 10px;white-space:nowrap}
-.cert-issuer{color:#d6d6dc;font-size:.9rem;margin-top:6px;line-height:1.7}
-.cert-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.cert-meta span{font-size:.78rem;color:#a9a9b2;background:#131317;border:1px solid #2a2a30;border-radius:8px;padding:4px 10px;direction:ltr}
-.cert-note{color:#8d8d96;font-size:.82rem;line-height:1.7;margin-top:10px}
-.cert .lnk{display:inline-block;color:#ff5b6b;text-decoration:none;font-size:.85rem;margin-top:12px;border-bottom:1px dashed rgba(255,91,107,.45);padding-bottom:2px}
+.cert-top{display:flex;align-items:center;gap:14px}
+.cert-badge{flex:0 0 auto;width:46px;height:46px;border-radius:12px;background:radial-gradient(circle at 30% 25%,#ff3344,#a30f1c);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.6rem;letter-spacing:.02em;color:#fff;direction:ltr;text-align:center;box-shadow:0 6px 18px rgba(225,29,46,.35)}
+.cert-title{min-width:0}
+.cert-title h3{font-size:1.02rem;line-height:1.45;color:#fff}
+.cert-issuer{color:#a9a9b2;font-size:.85rem;margin-top:4px;line-height:1.6}
+.cert-meta{display:flex;flex-wrap:wrap;gap:8px}
+.cert-meta span{font-size:.76rem;color:#b9b9c0;background:#131317;border:1px solid #2a2a30;border-radius:8px;padding:4px 10px}
+.cert-meta span.code,.cert-meta span.date{direction:ltr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.72rem;letter-spacing:.02em}
+.cert-meta span.tag{color:#ff5b6b;background:rgba(225,29,46,.12);border-color:rgba(225,29,46,.35);font-weight:700}
+.cert-note{color:#8d8d96;font-size:.82rem;line-height:1.75}
+.cert .lnk{display:inline-block;align-self:flex-start;margin-top:auto;color:#ff5b6b;text-decoration:none;font-size:.85rem;border-bottom:1px dashed rgba(225,29,46,.45);padding-bottom:2px}
 .cert .lnk:hover{color:#fff;border-color:#fff}
-@media(max-width:520px){.cert{padding:16px;gap:12px}.cert-badge{width:44px;height:44px;border-radius:12px;font-size:.66rem}}
 @media(max-width:520px){.job h3{font-size:1rem}.card,.cvcard{padding:16px}}
 @media print{
   canvas,.hint,.tops,.hero,.mimo-sfx-t,#mi{display:none!important}
@@ -195,24 +196,28 @@ footer{text-align:center;color:#666;padding:30px}
 <section class="rev" id="certs"><h2><span>#</span> الشهادات</h2>
 <div class="cert-grid">
  <article class="cert">
-  <div class="cert-badge">HUAWEI</div>
-  <div class="cert-body">
-   <h3>Computer Networks Course <span class="cert-tag">إتمام كورس</span></h3>
-   <p class="cert-issuer">Huawei ICT Academy</p>
-   <div class="cert-meta"><span>2026-01-24</span><span>ICT20260104000493</span></div>
-   <p class="cert-note">شهادة إتمام (Certificate of Completion) للكورس، ومش امتحان شهادة هواوي الاحترافية.</p>
-   <a class="lnk" href="assets/huawei-ict-certificate.jpg" target="_blank" rel="noopener">صورة الشهادة</a>
+  <div class="cert-top">
+   <div class="cert-badge">HUAWEI</div>
+   <div class="cert-title">
+    <h3>Computer Networks Course</h3>
+    <p class="cert-issuer">Huawei ICT Academy</p>
+   </div>
   </div>
+  <div class="cert-meta"><span class="tag">إتمام كورس</span><span class="date">2026-01-24</span><span class="code">ICT20260104000493</span></div>
+  <p class="cert-note">شهادة إتمام (Certificate of Completion) للكورس، ومش امتحان شهادة هواوي الاحترافية.</p>
+  <a class="lnk" href="assets/huawei-ict-certificate.jpg" target="_blank" rel="noopener">صورة الشهادة</a>
  </article>
  <article class="cert">
-  <div class="cert-badge">DECI</div>
-  <div class="cert-body">
-   <h3>Digital Egypt Cubs Initiative · Level-2 <span class="cert-tag">إتمام كورس</span></h3>
-   <p class="cert-issuer">مبادرة أشبال مصر الرقمية (DECI) — الدفعة الرابعة · موقّعة من م. وليد الإنجباوي ود. هدى بركة</p>
-   <div class="cert-meta"><span>Sep. 2026</span></div>
-   <p class="cert-note">شهادة إتمام (Certificate of Completion) للمستوى الثاني، الدفعة الرابعة، سبتمبر 2026.</p>
-   <a class="lnk" href="assets/deci-level2-certificate.pdf" target="_blank" rel="noopener">ملف الشهادة (PDF)</a>
+  <div class="cert-top">
+   <div class="cert-badge">DECI</div>
+   <div class="cert-title">
+    <h3>Digital Egypt Cubs Initiative · Level-2</h3>
+    <p class="cert-issuer">مبادرة أشبال مصر الرقمية — الدفعة الرابعة · موقّعة من م. وليد الإنجباوي ود. هدى بركة</p>
+   </div>
   </div>
+  <div class="cert-meta"><span class="tag">إتمام كورس</span><span class="date">Sep. 2026</span><span>Batch 4</span></div>
+  <p class="cert-note">شهادة إتمام (Certificate of Completion) للمستوى الثاني، الدفعة الرابعة، سبتمبر 2026.</p>
+  <a class="lnk" href="assets/deci-level2-certificate.pdf" target="_blank" rel="noopener">ملف الشهادة (PDF)</a>
  </article>
 </div>
 </section>
